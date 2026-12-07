@@ -1,0 +1,24 @@
+# OS junk
+Thumbs.db
+.DS_Store
+
+# Temp / working files
+*.tmp
+~$*
+
+# Keep inbox clean in git (raw drops are ephemeral)
+inbox/calendar/*.zip
+inbox/calendar/*.ics
+inbox/calendar/*.pdf
+inbox/meet-notes/*.zip
+inbox/meet-notes/*.docx
+
+# But keep the HOW-TO guides
+!inbox/calendar/_HOW-TO-EXPORT.md
+!inbox/meet-notes/_HOW-TO-EXPORT.md
+
+# Archive (sensitive: raw transcripts + calendar data)
+archive/calendar/*
+archive/meet-notes/*
+!archive/calendar/_ABOUT.md
+!archive/meet-notes/_ABOUT.md
