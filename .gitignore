@@ -22,3 +22,7 @@ archive/calendar/*
 archive/meet-notes/*
 !archive/calendar/_ABOUT.md
 !archive/meet-notes/_ABOUT.md
+
+# Recaps (personal, not for the repo)
+recaps/*.md
+!recaps/_ABOUT.md
